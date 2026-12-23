@@ -3,74 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Smart Planner support, FAQs, permissions help and contact information.">
-  <title>Support - Smart Planner</title>
+  <meta name="description" content="Tap the input bar at the bottom of Plan or Insights. Speak or type your plans, review the draft, then save. Use the gear in the upper right to open Settings.">
+  <title>Help center - Smart Planner</title>
   <link rel="icon" href="app-icon.jpg">
   <link rel="stylesheet" href="site.css">
   <style>
     .support-main{padding:72px 0 110px}.support-hero{max-width:780px;margin-bottom:55px}.support-hero h1{font-size:clamp(52px,8vw,86px)}.support-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.support-card{padding:30px;background:#fff;border:2px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.support-card.wide{grid-column:1/-1}.support-card h2{margin:0 0 18px;font-size:28px}.support-card h3{margin:26px 0 8px;font-size:19px}.support-card p,.support-card li{color:var(--subtle);line-height:1.65}.support-card li+li{margin-top:8px}.support-card a{font-weight:700}.faq{padding:18px 0;border-top:1.5px solid #d8d1c7}.faq:first-of-type{border-top:0}.faq strong{display:block;margin-bottom:6px}.contact-card{background:var(--green)}@media(max-width:760px){.support-grid{grid-template-columns:1fr}.support-card.wide{grid-column:auto}}
+    .support-hero h1{font-size:clamp(36px,6vw,68px);line-height:1.14;letter-spacing:-.03em}.support-card{min-width:0;overflow-wrap:anywhere}.support-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr))}.languages{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:36px}.languages a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}.languages [aria-current]{text-decoration:underline;text-underline-offset:6px}.support-main{padding-top:28px}.support-hero{margin-bottom:32px}.faq summary{font-weight:700;cursor:pointer;padding:10px 0;min-height:44px}.faq{padding:6px 0}.support-card p{margin:8px 0 14px}
   </style>
+  <link rel="alternate" hreflang="zh-Hans" href="support-zh.html">
+  <link rel="alternate" hreflang="zh-Hant" href="support-zh-hant.html">
+  <link rel="alternate" hreflang="ja" href="support-ja.html">
+  <link rel="alternate" hreflang="ko" href="support-ko.html">
+  <link rel="alternate" hreflang="es" href="support-es.html">
+  <link rel="alternate" hreflang="en" href="support.html">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="index.html"><img src="app-icon.jpg" alt="" width="42" height="42"><span>Smart Planner</span></a>
-    <nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="privacy-policy.html">Privacy</a><a class="language" href="support-zh.html">简体中文</a></nav>
+    <nav><a href="index.html">Home</a><a href="privacy-policy.html">Privacy</a></nav>
   </header>
   <main class="support-main shell">
+    <div class="languages">
+      <a href="support-zh.html" lang="zh-Hans">简体中文</a>
+      <a href="support-zh-hant.html" lang="zh-Hant">繁體中文</a>
+      <a href="support-ja.html" lang="ja">日本語</a>
+      <a href="support-ko.html" lang="ko">한국어</a>
+      <a href="support-es.html" lang="es">Español</a>
+      <a href="support.html" lang="en" aria-current="page">English</a>
+    </div>
     <section class="support-hero">
-      <span class="kicker">Help center</span>
+      <span class="kicker">Help center · 4.4.0</span>
       <h1>How can we help?</h1>
-      <p class="lead">Find answers about permissions, Apple sync, widgets, AI planning and subscriptions.</p>
+      <p class="lead">Tap the input bar at the bottom of Plan or Insights. Speak or type your plans, review the draft, then save. Use the gear in the upper right to open Settings.</p>
+      <a href="#faq">Frequently asked questions ↓</a> &nbsp; <a href="#contact">Contact support ↓</a>
     </section>
     <div class="support-grid">
       <section class="support-card">
         <h2>Getting started</h2>
-        <ol>
-          <li>Grant full Calendar and Reminders access when prompted.</li>
-          <li>Type an event or todo in natural language.</li>
-          <li>Review the recognized date, time, calendar or reminder list.</li>
-          <li>Save and manage it from Plan or Apple's apps.</li>
-        </ol>
+        <p>Tell Smart Planner what you need to do, in your own words. Try “Meet Alex tomorrow at 3 PM, send the report by Friday, and pick up milk.”</p>
+        <p>Smart Planner turns your message into calendar events and reminders. Review the details, make changes, and choose where to save each item in Apple Calendar or Reminders.</p>
       </section>
       <section class="support-card">
-        <h2>What's in version 3.2</h2>
-        <ul>
-          <li>Calendar view for events, todos and daily summaries</li>
-          <li>Two-way Apple Calendar and Reminders integration</li>
-          <li>Unscheduled and overdue todo management</li>
-          <li>Agenda and daily-summary widgets</li>
-          <li>English and Simplified Chinese, Paper Pop and Soft Aura themes</li><li>Voice-to-text with review before sending</li><li>iOS / iPadOS 17.0 or later</li>
-        </ul>
+        <h2>See what fits today</h2>
+        <p>Tap a date to see your day, or swipe to change weeks. All-day items appear first. Set your available hours and compare them with the time already scheduled. If a new event would put you over your limit, move it to tomorrow with a tap or keep it where it is.</p>
+      </section>
+      <section class="support-card">
+        <h2>Join meetings from your plan</h2>
+        <p>Smart Planner recognizes meeting links from Zoom, Google Meet, Microsoft Teams, Webex, Tencent Meeting, Feishu, DingTalk, and Lark. For supported meetings, the Join button appears on your timeline from 10 minutes before the meeting starts until 15 minutes after it ends. Shared Feishu calendar links open the event details first.</p>
+      </section>
+      <section class="support-card">
+        <h2>Focus and review</h2>
+        <p>Start a focus timer from a task and follow it with Live Activities. Review daily summaries and see how your scheduled time and focused work compare in Insights.</p>
       </section>
       <section class="support-card wide">
+        <h2>Keep planning offline</h2>
+        <p>On a flight or somewhere with a weak signal? Review your schedule, edit events, and create drafts using on-device rules. An offline indicator lets you know when cloud AI is unavailable.</p>
+      </section>
+      <section id="faq" class="support-card wide">
         <h2>Frequently asked questions</h2>
-        <div class="faq" id="subscription"><strong>What are the Free and Pro parsing allowances?</strong><p>Free includes 3 AI parses per calendar month, resetting on the 1st. Pro Monthly, Yearly and Lifetime all include unlimited parsing. See the app for current prices and available plans.</p></div>
-        <div class="faq"><strong>Does updating reset this month’s usage?</strong><p>No. Updating preserves this month’s usage. If you have used 3 or more parses, your remaining allowance is 0. Your free allowance resets next calendar month, or you can upgrade to Pro for unlimited parsing.</p></div>
-        <div class="faq"><strong>How do I restore purchases?</strong><p>Open Mine → Subscription and tap Restore Purchases using the Apple account that made the purchase.</p></div>
-        <div class="faq"><strong>How do todo dates and times work?</strong><p>Set the date and time separately. Turning off Set Time keeps the date; turning off Set Date also removes the specific time and repeat settings. Undated todos appear in Unscheduled. Rescheduling an overdue todo requires a date.</p></div>
-        <div class="faq"><strong>Are my calendar list selections saved?</strong><p>Selections are saved locally and survive normal updates. With Pro and app iCloud sync enabled, uniquely matching lists sync asynchronously between devices using the same Apple account. Set local calendars or indistinguishable duplicate lists on each device.</p></div>
-        <div class="faq"><strong>Why is full Calendar and Reminders access required?</strong><p>Smart Planner displays and manages existing events and tasks. Full access is required to read, create, edit, complete, delete and synchronize these items.</p></div>
-        <div class="faq"><strong>I denied permission. How do I enable it again?</strong><p>Open iPhone Settings, find Smart Planner, then enable full access for Calendars and Reminders. Return to the app and reopen the permissions section if the status does not update immediately.</p></div>
-        <div class="faq"><strong>Why did my widget not update immediately?</strong><p>Smart Planner requests widget reloads after changes, but iOS controls the final refresh timing. Open the app once and confirm Calendar and Reminders permissions are still enabled.</p></div>
-        <div class="faq"><strong>What are “Unscheduled” todos?</strong><p>These are incomplete reminders without a due date. Use the Unscheduled entry in Plan to assign dates, edit or delete them.</p></div>
-        <div class="faq"><strong>How do I manage my subscription?</strong><p>Use Mine → Subscription in Smart Planner, or open iPhone Settings → Apple Account → Subscriptions.</p></div>
-        <div class="faq"><strong>How is AI data handled?</strong><p>AI requests may send your input and the relevant schedule context required for the planning or summary you requested. See the <a href="privacy-policy.html">privacy policy</a> for details.</p></div>
+        <details class="faq"><summary>Where is the task I just saved?</summary><p>Check the date and reminder list. Tasks without dates appear under Unscheduled in Plan. If you saw a save confirmation, pull to refresh rather than creating a duplicate. Allow full Calendar and Reminders access in device settings and check your list filters.</p></details>
+        <details class="faq"><summary>Why didn’t the link take me straight into a meeting?</summary><p>Tap the event title for details. A shared Feishu calendar link opens an event that may not include a video call. Use the meeting card menu to copy, replace or remove the link. Save any changes. Allow notifications for meeting alerts.</p></details>
+        <details class="faq"><summary>How do I restore purchases?</summary><p>Use the Apple Account that made the purchase and choose Restore Purchases in the app’s settings. Manage renewals under your Apple Account in device settings.</p></details>
+        <details class="faq"><summary>Why hasn’t my widget updated?</summary><p>Open the app to check permissions and data, then check your widget settings. The system controls refresh timing.</p></details>
+        <details class="faq"><summary>Does updating reset this month’s usage?</summary><p>No. Updating preserves this month’s usage. If you have used 3 or more parses, your remaining allowance is 0. Your free allowance resets next calendar month, or you can upgrade to Pro for unlimited parsing.</p></details>
+        <details class="faq"><summary>How do todo dates and times work?</summary><p>Set the date and time separately. Turning off Set Time keeps the date; turning off Set Date also removes the specific time and repeat settings. Undated todos appear in Unscheduled. Rescheduling an overdue todo requires a date.</p></details>
+        <details class="faq"><summary>Are my calendar list selections saved?</summary><p>Selections are saved locally and survive normal updates. With Pro and app iCloud sync enabled, uniquely matching lists sync asynchronously between devices using the same Apple account. Set local calendars or indistinguishable duplicate lists on each device.</p></details>
+        <details class="faq"><summary>What are “Unscheduled” todos?</summary><p>These are incomplete reminders without a due date. Use the Unscheduled entry in Plan to assign dates, edit or delete them.</p></details>
       </section>
-      <section class="support-card">
-        <h2>Troubleshooting</h2>
-        <h3>Events or todos are missing</h3>
-        <ul><li>Check Calendar and Reminders permissions.</li><li>Open Calendar list selection and enable the required lists.</li><li>Pull to refresh or use the refresh button.</li></ul>
-        <h3>AI parsing fails</h3>
-        <ul><li>Check your internet connection.</li><li>Try a shorter, more explicit sentence.</li><li>Confirm your monthly usage or subscription status (Free: 3 AI parses per calendar month, resetting on the 1st).</li></ul>
+      <section id="subscription" class="support-card">
+        <h2>Smart Planner Pro</h2>
+        <p>Requires iOS 17 or later. To use Apple Calendar and Reminders, allow access when prompted. When you use cloud AI, the text and schedule details needed to process your request are sent to the AI provider. The free version includes three AI parses per month. Pro includes unlimited AI parsing.</p>
+        <a href="privacy-policy.html">Privacy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>
       </section>
-      <section class="support-card contact-card">
+      <section id="contact" class="support-card contact-card">
         <h2>Contact support</h2>
-        <p>Include your device model, iOS version and a short description of what happened. Screenshots are useful, but remove sensitive schedule details first.</p>
-        <p><a href="mailto:cray.huang@gmail.com?subject=Smart%20Planner%20Support">cray.huang@gmail.com →</a></p>
-        <p>We usually reply within 24–48 hours.</p>
+        <p>Include your device model, OS and app versions, and steps to reproduce the problem. Remove schedule details, names and meeting links from screenshots.</p>
+        <a href="mailto:cray.huang@gmail.com?subject=Smart%20Planner%20Support">cray.huang@gmail.com →</a>
       </section>
     </div>
   </main>
-  <footer class="site-footer shell"><div><strong>Smart Planner</strong><p>Version 3.2 · Productivity</p></div><div class="footer-links"><a href="index.html">Home</a><a href="privacy-policy.html">Privacy</a><a href="support-zh.html">简体中文</a></div><p class="copyright">© 2026 Cray Huang · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">粤ICP备2020105994号</a></p></footer>
+  <footer class="site-footer shell"><strong>Smart Planner 4.4.0</strong><div class="footer-links"><a href="index.html">Home</a><a href="privacy-policy.html">Privacy</a></div><p class="copyright">© 2026 Cray Huang · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">粤ICP备2020105994号</a></p></footer>
 </body>
 </html>
